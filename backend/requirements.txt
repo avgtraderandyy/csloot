@@ -1,0 +1,12 @@
+fastapi==0.116.1
+uvicorn==0.35.0
+starlette==0.47.3
+SQLAlchemy==2.0.38
+psycopg2-binary==2.9.10
+python-dotenv==1.0.0
+python-multipart==0.0.20
+pydantic==2.10.6
+solana==0.36.9
+solders==0.26.0
+base58==2.1.1
+requests==2.31.0

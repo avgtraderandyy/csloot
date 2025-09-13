@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', 'Monaco', 'Menlo', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(139, 69, 19, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(101, 67, 33, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 40% 80%, rgba(92, 51, 23, 0.15) 0%, transparent 50%),
+    linear-gradient(
+      to bottom,
+      #1a1a1a,
+      #0d0d0d
+    );
+  min-height: 100vh;
+}
+
+/* Animation utilities */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Button styles */
+.btn {
+  @apply px-6 py-3 rounded-lg font-semibold cursor-pointer transition-all duration-300 inline-flex items-center justify-center gap-2 text-base;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-amber-700 to-amber-900 text-white border-2 border-amber-600 font-mono font-black;
+}
+
+.btn-primary:hover {
+  @apply transform -translate-y-0.5 shadow-lg shadow-amber-500/50;
+}
+
+.btn-secondary {
+  @apply bg-gray-800 bg-opacity-80 text-gray-300 border-2 border-amber-800 font-mono font-black;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-700 bg-opacity-90 transform -translate-y-0.5;
+}
+
+/* Card styles */
+.card {
+  @apply bg-gradient-to-br from-gray-900 to-black border-2 border-amber-800 rounded-lg p-8 shadow-2xl;
+}
+
+/* Custom scale classes for animation phases */
+.scale-108 {
+  transform: scale(1.08);
+}
+
+.scale-115 {
+  transform: scale(1.15);
+}
+
+.scale-120 {
+  transform: scale(1.20);
+}
+
+/* Grid item image styling */
+.grid-item-image {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+  transition: all 0.3s ease;
+}
+
+.grid-item-image:hover {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.7));
+  transform: scale(1.05);
+}
+
+/* Smooth animation classes for grid highlighting */
+.animate-smooth-pulse {
+  animation: smooth-pulse 1s ease-in-out infinite;
+}
+
+@keyframes smooth-pulse {
+  0%, 100% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.animate-smooth-glow {
+  animation: smooth-glow 0.8s ease-in-out infinite;
+}
+
+@keyframes smooth-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(251, 191, 36, 0.6);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .card {
+    @apply p-6;
+  }
+}
